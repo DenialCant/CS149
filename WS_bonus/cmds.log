@@ -1,0 +1,64 @@
+    1  pwd
+    2  cd Desktop/
+    3  cd ~
+    4  cd Desktop/
+    5  ls -later ; mkdir cs149 ; cd cs149
+    6  ls -latr ; mkdir cs149 ; cd cs149
+    7  exit
+    8  cd~
+    9  cd ~
+   10  pwd
+   11  ls -latr ; mkdir cs149 ; cd cs149
+   12  date
+   13  pwd
+   14  cd ~
+   15  cd cs149
+   16  ls -latr ; mkdir wsA ; cd wsA
+   17  ls -latr
+   18  echo $?
+   19  man ps
+   20  ps aux
+   21  top
+   22  wget https://github.com/torvalds/linux/archive/master.zip
+   23  unzip master.zip
+   24  sudo apt update
+   25  sudo apt install unzip
+   26  unzip master.zip
+   27  cd linux-master
+   28  pwd
+   29  alias l='ls -latr'
+   30  l
+   31  find . -name mem.c
+   32  find . -name mem.c | xargs head
+   33  find . -name mem.c | xargs grep 86
+   34  cd ..
+   35  pwd
+   36  pstree
+   37  ps -a -f -x
+   38  ps -a -f -x | more
+   39  top
+   40  man kill
+   41  echo $?
+   42  echo $$
+   43  cd ~
+   44  cd cs149
+   45  cd wsa
+   46  cd wsA
+   47  ls | wc
+   48  ls | sort
+   49  ls | sort | wc
+   50  ls -latr /bin/ > a.out
+   51  cat a.out | more
+   52  strace ls
+   53  sudo apt install strace
+   54  strace ls
+   55  du -sh .
+   56  df -i
+   57  history > worksheetA.log
+   58  head worksheetA.log
+   59  tail worksheetA.log
+   60  cat worksheetA.log
+   61  exit
+   62  history > cmd.log
+   63  ls
+   64  history > cmds.log
